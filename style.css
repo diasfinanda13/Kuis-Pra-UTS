@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f9f6f1;
+  color: #3e2c2c;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #4b2e1e;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.nav-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #f4e2c8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f4e2c8;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffe18f;
+}
+
+.hero {
+  background: url("../images/coffee-bg.jpg") center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-content h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  background-color: #d4a373;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #b07a51;
+}
+
+.featured {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.menu-items article {
+  background-color: #fff;
+  padding: 15px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-items img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.menu-items h3 {
+  margin: 10px 0 5px;
+}
+
+.menu-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu-section table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+.menu-section th, 
+.menu-section td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.menu-section th {
+  background-color: #d4a373;
+  color: white;
+}
+
+.menu-section tr:nth-child(even) {
+  background-color: #f9f2ea;
+}
+
+.about-section {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.team {
+  background-color: #fff7f0;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.team-container article {
+  background: #fff;
+  border-radius: 10px;
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.team-container img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.reservation-form {
+  padding: 60px 20px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.reservation-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.reservation-form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.reservation-form input,
+.reservation-form textarea {
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.reservation-form button {
+  margin-top: 15px;
+  background-color: #d4a373;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reservation-form button:hover {
+  background-color: #b07a51;
+}
+
+footer {
+  background-color: #4b2e1e;
+  color: #f4e2c8;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer address {
+  font-style: normal;
+  margin-bottom: 10px;
+}
